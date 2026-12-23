@@ -5,10 +5,10 @@ const Schedule = () => {
   const events = [
     {
       id: 1,
-      date: '25/11',
+      date: '23/12',
       title: 'Acoustic Night',
       venue: 'Đại học UEH',
-      time: '16:30 - 18:00',
+      time: '19:30 - 20:30',
       status: 'Sắp diễn ra'
     }
     /*{
