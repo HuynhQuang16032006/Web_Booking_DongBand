@@ -22,7 +22,8 @@ const Media = () => {
 
   const videos = [
     { id: '1', title: 'Chiếc Khăn Piêu', youtubeId: 'lmehbj2FkNQ' },
-    { id: '2', title: 'Soạn', youtubeId: '-l-OxiAns7Y' }
+    { id: '2', title: 'Soạn', youtubeId: '-l-OxiAns7Y' },
+    { id: '3', title: '2002', youtubeId: 'sUdxLxJit2w' }
   ];
 
   return (
