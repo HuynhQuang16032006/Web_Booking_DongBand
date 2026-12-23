@@ -5,8 +5,8 @@ import CKP_RiseUp_2026 from '../assets/CKP_RiseUp_2026.jpg';
 import Band_RiseUp from '../assets/Band_RiseUp.jpg';
 import ĐLTT_2026 from '../assets/ĐLTT_2026.JPG';
 import UEH_22_4 from '../assets/UEH_22-4.JPG';
-import Vocal_DLTT from '../assets/Vocal_DLTT.JPG';
-import Solo_Guitar from '../assets/Solo_Guitar.JPG';
+import HoaSen from '../assets/HoaSen.JPG';
+import UEH_25_11 from '../assets/UEH_25-11.JPG';
 const Media = () => {
   const [activeTab, setActiveTab] = useState('photos');
   const [playingVideo, setPlayingVideo] = useState(null);
@@ -16,8 +16,8 @@ const Media = () => {
     Band_RiseUp,
     ĐLTT_2026,
     UEH_22_4,
-    Vocal_DLTT,
-    Solo_Guitar,
+    HoaSen,
+    UEH_25_11,
   ];
 
   const videos = [
@@ -78,7 +78,7 @@ const Media = () => {
               return (
                 <div key={i} className="group relative overflow-hidden rounded-xl h-64 border border-gray-800 bg-black">
                   {isPlaying ? (
-                    <iframe 
+                    <iframe
                       className="w-full h-full"
                       src={`https://www.youtube.com/embed/${video.youtubeId}?autoplay=1`}
                       title={video.title}
@@ -91,13 +91,13 @@ const Media = () => {
                       <img
                         src={`https://img.youtube.com/vi/${video.youtubeId}/maxresdefault.jpg`}
                         alt={video.title}
-                        onError={(e) => { 
-                          e.target.onerror = null; 
-                          e.target.src = `https://img.youtube.com/vi/${video.youtubeId}/hqdefault.jpg`; 
+                        onError={(e) => {
+                          e.target.onerror = null;
+                          e.target.src = `https://img.youtube.com/vi/${video.youtubeId}/hqdefault.jpg`;
                         }}
                         className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 opacity-60 group-hover:opacity-40"
                       />
-                      <div 
+                      <div
                         className="absolute inset-0 flex flex-col items-center justify-center cursor-pointer"
                         onClick={() => setPlayingVideo(video.id)}
                       >
